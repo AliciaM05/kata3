@@ -8,7 +8,7 @@ public class MovieDeserializer {
     }
 
     private static Movie fromTsv(String[] split) {
-        return new Movie(split[2], toInt(split[7]));
+        return new Movie(split[2], toInt(split[5]), toInt(split[7]));
     }
 
     private static int toInt(String str) {
