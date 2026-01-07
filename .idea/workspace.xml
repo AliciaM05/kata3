@@ -4,8 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="02728eb4-63a8-468c-bff3-fe426e1368a3" name="Changes" comment="Changes from Kata2">
-      <change afterPath="$PROJECT_DIR$/src/main/java/software/ulpgc/kata3/model/Histogram.java" afterDir="false" />
+    <list default="true" id="02728eb4-63a8-468c-bff3-fe426e1368a3" name="Changes" comment="HistogramBuilder Created">
+      <change beforePath="$PROJECT_DIR$/src/main/java/software/ulpgc/kata3/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/software/ulpgc/kata3/Main.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -76,7 +76,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1767786752011</updated>
-      <workItem from="1767786752907" duration="851000" />
+      <workItem from="1767786752907" duration="1269000" />
     </task>
     <task id="LOCAL-00001" summary="Project Created">
       <option name="closed" value="true" />
@@ -94,7 +94,23 @@
       <option name="project" value="LOCAL" />
       <updated>1767787364300</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="Histogram Created">
+      <option name="closed" value="true" />
+      <created>1767787615242</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1767787615242</updated>
+    </task>
+    <task id="LOCAL-00004" summary="HistogramBuilder Created">
+      <option name="closed" value="true" />
+      <created>1767787854868</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1767787854868</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -114,6 +130,8 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Project Created" />
     <MESSAGE value="Changes from Kata2" />
-    <option name="LAST_COMMIT_MESSAGE" value="Changes from Kata2" />
+    <MESSAGE value="Histogram Created" />
+    <MESSAGE value="HistogramBuilder Created" />
+    <option name="LAST_COMMIT_MESSAGE" value="HistogramBuilder Created" />
   </component>
 </project>
